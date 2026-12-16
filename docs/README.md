@@ -347,7 +347,7 @@ snc_redis:
                 connection_timeout: 10
                 connection_persistent: true
                 read_write_timeout: 30
-                scan: !php/const REDIS::SCAN_PREFIX # OPT_SCAN option, phpredis only
+                # scan: !php/const Redis::SCAN_PREFIX # Only for type: phpredis with ext-redis installed
                 iterable_multibulk: false
                 throw_errors: true
                 cluster: predis
